@@ -6,7 +6,7 @@ Error messages provide information that can help you identify what went wrong an
 
 In this section, you will intentionally produce common command-line errors, examine the resulting messages, and practice correcting the commands. 
 
-## Excercise 1: Command Not Found
+## Exercise 1: Command Not Found
 
 A common cause of command-line errors is misspelling a command. 
 
@@ -65,7 +65,9 @@ When you encounter this error, first check the spelling and capitalization of th
 4. No. Different shells may use different wording to describe the same error.
 </details>
 
-## Excersize 2: No Such File or Directory
+
+
+## Exercise 2: No Such File or Directory
 
 A command can be spelled correctly and still produce an error. 
 
