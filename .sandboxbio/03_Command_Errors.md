@@ -77,7 +77,7 @@ Unlike the error encountered in Exercise 1, the problem is not with the command 
 
 ### Guided Practice
 
-The `cd` command is used to changed your current working directory. 
+The `cd` command is used to change your current working directory. 
 
 Before attempting to change directories, type `pwd` and press Return. 
 
