@@ -67,6 +67,9 @@ When you encounter this error, first check the spelling and capitalization of th
 
 
 
+
+
+
 ## Exercise 2: No Such File or Directory
 
 A command can be spelled correctly and still produce an error. 
