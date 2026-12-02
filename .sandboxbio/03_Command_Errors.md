@@ -2,9 +2,9 @@
 
 When working in the Terminal, you will occasionally encounter error messages. This is a normal part of working with the command line. 
 
-Error messages provided information that can help you identify what went wrong and determine how to correct the problem. 
+Error messages provide information that can help you identify what went wrong and determine how to correct the problem. 
 
-In this section, you will intentionally produced common command-line errors, examine the resulting messages, and practice correcting the commands. 
+In this section, you will intentionally produce common command-line errors, examine the resulting messages, and practice correcting the commands. 
 
 ## Excercise 1: Command Not Found
 
