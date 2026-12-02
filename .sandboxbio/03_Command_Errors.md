@@ -18,7 +18,7 @@ At the command prompt, type 'whomai' and press Return.
 
 You should see an error message similar to:
 
-'bash: whomai" command not found'
+'bash: whomai' command not found'
 
 If you are working in the Terminal on a Mac, you may instead see:
 
