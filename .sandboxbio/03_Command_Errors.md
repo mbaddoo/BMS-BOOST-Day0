@@ -63,5 +63,6 @@ When you encounter this error, first check the spelling and capitalization of th
 2. The command 'whoami' was misspelled.
 3. 'pwd'
 4. No. Different shells may use different wording to describe the same error.
-
 <details>
+  
+</details>
