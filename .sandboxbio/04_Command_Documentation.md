@@ -65,3 +65,51 @@ Notice that the normal command prompt reappears. You are now ready to enter anot
 
 **Remember:** While viewing a manual page, you are navigating documentation rather than entering commands at the shell prompt.
 
+### Independent Practice
+
+Now that you have learned how to access and navigate a manual page, try locating documentation for another command introduced in Section 1.4.
+
+Complete the following tasks:
+
+1. Open the manual page for the `whoami` command.
+2. Locate the NAME, SYNOPSIS, and DESCRIPTION sections.
+3. Read the DESCRIPTION section to determine what information the command provides.
+4. Use the Spacebar and arrow keys to explore the documentation.
+5. Identify at least one available command option.
+6. Exit the manual page and return to the command prompt.
+7. Execute the `whoami` command and observe its output.
+
+Compare the output of the `whoami` command with what you learned from its manual page.
+
+### Key Takeaway
+
+You do not need to memorize every command or its available options. Knowing how to locate, navigate, and interpret command documentation will help you work more independently and confidently in bioinformatics.
+
+### Check Your Understanding
+
+Before revealing the answers, try answering the following questions:
+
+1. What is the purpose of the `man` command?
+2. What command would you enter to access the manual page for `whoami`?
+3. What type of information is provided in the SYNOPSIS section of a manual page?
+4. Which section provides additional information about what a command does and how it can be used?
+5. Which key should you press to exit a manual page and return to the command prompt?
+6. Why is knowing how to access command documentation an important skill in bioinformatics?
+
+<details>
+<summary>Reveal answers</summary>
+
+1. The `man` command displays documentation for a specified command, commonly called a manual page or man page.
+
+2. `man whoami`
+
+3. The SYNOPSIS section shows the general structure of a command, including its options and arguments, when applicable.
+
+4. The DESCRIPTION section provides additional information about what a command does and how it can be used.
+
+5. Press the lowercase `q` key to exit the manual page and return to the command prompt. You do not need to press Return.
+
+6. Knowing how to access command documentation allows you to learn unfamiliar commands, identify available options, troubleshoot problems, and work more independently without having to memorize every command.
+
+</details>
+
