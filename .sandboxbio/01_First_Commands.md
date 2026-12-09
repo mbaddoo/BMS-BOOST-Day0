@@ -23,6 +23,10 @@ The terminal displays `sandbox` because you are working in sandbox.bio's simulat
 
 Try it yourself: Compare the username displayed by `whoami` with the username shown in the Terminal prompt on a Mac. 
 
+<br>
+
+---
+
 ## Exercise 2 — Where am I?
 
 The `pwd` command stands for *print working directory*. It displays your current location in the file system.
