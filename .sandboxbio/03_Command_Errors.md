@@ -26,7 +26,7 @@ If you are working in the Terminal on a Mac, you may instead see:
 
 ### Explanation
 
-Although the wording differs between Bash ans zsh, both error messages indicate that the shell could not find a command named `whomai`.
+Although the wording differs between Bash and zsh, both error messages indicate that the shell could not find a command named `whomai`.
 
 In this example, the command `whoami` was misspelled. 
 
@@ -93,7 +93,7 @@ You should see an error message similar to:
 
 `-bash: cd: BOOST_12345: No such file or directory`
 
-If you are working with in the Terminal on a Mac, you may instead see:
+If you are working in the Terminal on a Mac, you may instead see:
 
 `cd: no such file or directory: BOOST_12345`
 
@@ -117,7 +117,7 @@ The `pwd` command is a useful tool for verifying your location within the file s
 
 ### Independent Practice
 
-1. Use the Up Arrow key to recall the unsuccessful `cd BOOST_12345` command.
+1. Press the Up Arrow key twice (or until the unsuccessful `cd BOOST_12345` command appears at the prompt).
 2. Edit the command so that it reads `cd .` and press Return.
 3. Type `pwd` and press Return.
 4. Examine the output.
